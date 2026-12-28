@@ -1,0 +1,1 @@
+{"original":["a","b","c"],"new":["c","a","b"],"alignment":[{"id":"a","new_index":1},{"id":"b","new_index":2},{"id":"c","new_index":0}]}

@@ -1,0 +1,12 @@
+a864a40107e6f7af8f65d52dc68d3a5dbc8c28cd4bc1f58a753991eb943d2278  ./.claude/skills/json-array-alignment-provenance-audit/SKILL.md
+42a0da46ded388ff8a24b24c6557a35ff654784e890d38531b14f92dc1fc6c69  ./.claude/skills/json-array-alignment-provenance-audit/references/schema.md
+8ad181a7a275d1749ed33eb37c65769bd955cef29dc3472f33529dccd9403f0d  ./.claude/skills/json-array-alignment-provenance-audit/scripts/audit.py
+e2ec7cf8f3be86c12a8bb85e150da14f2d24798d35e49855b5426ce242269826  ./README.md
+e3751105f4b5e4ea7548eca9dbebb9c9dfb79a6157b9153a5ae5e01f2ddf4474  ./evidence/independent-summary.json
+28291a4e9a418e177214e1523612baf0a12d23c382c208105064ed9566d3c084  ./evidence/independent_oracle.py
+acdcd5b60804ab1dff62188d2c6aafb8eb5d8472bcc310ec497c92bd4b3083dc  ./evidence/native-tests.txt
+db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0  ./evidence/validator.txt
+6660ec8103fcfb74a8124c1ee2d06609dfa61c0e4335150698194138ec92dc3e  ./examples/fail.json
+6df8999b7aa94d85142f7453ec8157217d55ba44aaa5aa6662934bb68b69c8d7  ./examples/pass.json
+8895b1838cffcf5a75b3a6667836f80b39f2de90276de8bc0a47e499aceb29b4  ./examples/review.json
+c755731189f634677d09b087165bab6d66bb582f3585902644b688c058b366c8  ./tests/test_audit.py

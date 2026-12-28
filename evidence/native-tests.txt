@@ -1,0 +1,31 @@
+test_alignment_order_independent (test_audit.TestCLI.test_alignment_order_independent) ... ok
+test_bad_json (test_audit.TestCLI.test_bad_json) ... ok
+test_bounds (test_audit.TestCLI.test_bounds) ... ok
+test_detect_observed_read_time_mutation (test_audit.TestCLI.test_detect_observed_read_time_mutation) ... ok
+test_detect_path_switch_after_open (test_audit.TestCLI.test_detect_path_switch_after_open) ... ok
+test_duplicate_id (test_audit.TestCLI.test_duplicate_id) ... ok
+test_duplicate_index_different_ids (test_audit.TestCLI.test_duplicate_index_different_ids) ... ok
+test_duplicate_json_keys (test_audit.TestCLI.test_duplicate_json_keys) ... ok
+test_duplicate_null (test_audit.TestCLI.test_duplicate_null) ... ok
+test_duplicate_source_id_invalid (test_audit.TestCLI.test_duplicate_source_id_invalid) ... ok
+test_empty (test_audit.TestCLI.test_empty) ... ok
+test_exact_fields (test_audit.TestCLI.test_exact_fields) ... ok
+test_examples (test_audit.TestCLI.test_examples) ... ok
+test_false_missing (test_audit.TestCLI.test_false_missing) ... ok
+test_id_guard (test_audit.TestCLI.test_id_guard) ... ok
+test_index_out_of_range (test_audit.TestCLI.test_index_out_of_range) ... ok
+test_missing_actual (test_audit.TestCLI.test_missing_actual) ... ok
+test_missing_claim (test_audit.TestCLI.test_missing_claim) ... ok
+test_new_only (test_audit.TestCLI.test_new_only) ... ok
+test_root_types (test_audit.TestCLI.test_root_types) ... ok
+test_seeded_position_oracle_and_mutations (test_audit.TestCLI.test_seeded_position_oracle_and_mutations) ... ok
+test_special_files (test_audit.TestCLI.test_special_files) ... ok
+test_type_guard (test_audit.TestCLI.test_type_guard) ... ok
+test_unknown_claim (test_audit.TestCLI.test_unknown_claim) ... ok
+test_unknown_claim_concrete_index (test_audit.TestCLI.test_unknown_claim_concrete_index) ... ok
+test_wrong_index (test_audit.TestCLI.test_wrong_index) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests
+
+OK
